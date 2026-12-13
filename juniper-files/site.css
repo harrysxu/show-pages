@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.65;
+  color: #23342e;
+  background: #f4eddf;
+  --forest: #15382f;
+  --paper: #fffcf4;
+  --rule: #d8c9ac;
+  --muted: #506159;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #235a48; text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid #8b471d; outline-offset: 4px; }
+.wrap { width: min(48rem, calc(100% - 2rem)); margin-inline: auto; }
+.masthead { background: var(--forest); color: #fffaed; border-bottom: .22rem solid #ba9c64; }
+.masthead .wrap { display: flex; flex-wrap: wrap; gap: .6rem 1.3rem; align-items: center; justify-content: space-between; padding-block: 1rem; }
+.masthead a { color: inherit; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; text-decoration: none; font-weight: 700; line-height: 1.25; }
+.brand img { width: 2.4rem; height: 2.4rem; border-radius: .55rem; }
+nav { display: flex; flex-wrap: wrap; gap: .45rem 1rem; align-items: center; }
+nav a { display: inline-block; padding-block: .32rem; }
+main { padding-block: clamp(1.4rem, 6vw, 3.6rem); }
+h1, h2, h3 { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; line-height: 1.23; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 6vw, 3.25rem); margin: .15rem 0 .55rem; }
+h2 { font-size: clamp(1.6rem, 4vw, 2.18rem); margin: 0 0 .8rem; }
+h3 { font-size: 1.22rem; margin: 1.45rem 0 .32rem; }
+p { margin: 0 0 .8rem; }
+p:last-child { margin-bottom: 0; }
+.subtitle, .meta { color: var(--muted); }
+.subtitle { font-size: 1.15rem; }
+.locales { margin-block: 1.25rem 1.65rem; }
+.locales a { border: 1px solid var(--rule); border-radius: 2rem; padding: .3rem .8rem; background: var(--paper); }
+.sheet { padding: clamp(1rem, 4vw, 2rem); background: var(--paper); border: 1px solid var(--rule); border-radius: 1rem; scroll-margin-top: 1rem; overflow-wrap: anywhere; }
+.sheet + .sheet { margin-top: 1.25rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; margin-top: 1.25rem; }
+.card { display: flex; flex-direction: column; gap: .35rem; padding: 1.2rem; border: 1px solid var(--rule); border-radius: .85rem; background: var(--paper); text-decoration: none; }
+.card strong { font-size: 1.15rem; text-decoration: underline; }
+.card span { color: var(--muted); }
+footer { border-top: 1px solid var(--rule); padding-block: 1.25rem 2rem; color: var(--muted); }
+footer nav { margin-bottom: .65rem; }
