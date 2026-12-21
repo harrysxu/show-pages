@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策 - 头痛管家</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: #f5f5f7;
+            color: #333;
+            line-height: 1.8;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            padding: 48px 24px;
+            text-align: center;
+        }
+        .header h1 { font-size: 28px; margin-bottom: 8px; }
+        .header p { font-size: 14px; opacity: 0.85; }
+        .container {
+            max-width: 800px;
+            margin: -24px auto 48px;
+            background: #fff;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+        }
+        h2 {
+            font-size: 20px;
+            color: #1a1a2e;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #667eea;
+        }
+        h3 { font-size: 16px; color: #444; margin-top: 20px; margin-bottom: 8px; }
+        p, li { font-size: 15px; color: #555; margin-bottom: 8px; }
+        ul { padding-left: 24px; margin-bottom: 16px; }
+        .highlight {
+            background: #f0f0ff;
+            border-left: 4px solid #667eea;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+        }
+        .highlight p { margin-bottom: 0; color: #444; }
+        .footer {
+            text-align: center;
+            padding: 24px;
+            font-size: 13px;
+            color: #999;
+        }
+        a { color: #667eea; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .back-link { display: inline-block; margin-bottom: 24px; font-size: 14px; }
+    </style>
+    <link rel="stylesheet" href="languages.css">
+</head>
+<body>
+    <div class="header">
+        <h1>🔒 隐私政策</h1>
+        <p>最后更新于 2026 年 12 月 16 日</p>
+    </div>
+
+    <div class="container">
+        <nav class="languages" aria-label="语言">
+        <a href="privacy-policy.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a>
+        <a href="en/privacy-policy.html" hreflang="en" lang="en">English</a>
+        <a href="zh-Hant/privacy-policy.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        <a href="ja/privacy-policy.html" hreflang="ja" lang="ja">日本語</a>
+    </nav>
+        <a href="index.html" class="back-link">← 返回首页</a>
+
+        <h2>概述</h2>
+        <div class="highlight">
+            <p><strong>头痛管家的个人记录保存在您的设备上。您可以选择使用 iCloud 同步、授权查询天气或主动导出记录。开发者不接收您的头痛记录。</strong></p>
+        </div>
+
+        <h2>1. 数据存储</h2>
+        <p>本应用使用 Apple 的 SwiftData 框架在您的设备本地存储数据。当您启用 iCloud 同步功能时，数据将通过 Apple 的 CloudKit 服务同步到您个人的 iCloud 私有数据库。</p>
+        <ul>
+            <li>开发者无法直接访问您的 iCloud 私有数据库</li>
+            <li>iCloud 同步为可选功能，您可以随时关闭</li>
+        </ul>
+
+        <h2>2. 信息收集与使用</h2>
+
+        <h3>2.1 您主动输入的数据</h3>
+        <p>本应用允许您记录以下个人健康信息，这些信息仅存储在您的设备本地和 iCloud 私有数据库中：</p>
+        <ul>
+            <li>偏头痛发作记录（时间、疼痛强度、症状、诱因等）</li>
+            <li>用药记录（药物名称、剂量、服用时间）</li>
+            <li>健康事件（用药、中医治疗、手术记录）</li>
+            <li>个人资料（姓名、年龄、性别等基本信息）</li>
+        </ul>
+
+        <h3>2.2 位置信息</h3>
+        <p>本应用请求"使用期间"位置权限，仅用于以下目的：</p>
+        <ul>
+            <li>通过 Apple WeatherKit 获取您所在位置的天气数据（温度、气压、湿度等）</li>
+            <li>帮助分析天气因素与偏头痛发作的关联</li>
+        </ul>
+        <div class="highlight">
+            <p>允许定位后，应用会用您的位置向 Apple 的天气和地理编码服务查询天气与地名。天气和地名可随发作记录保存，并在启用同步时同步到您的 iCloud 私有数据库。您可以在系统设置中关闭位置权限。</p>
+        </div>
+
+        <h3>2.3 健康数据（HealthKit）</h3>
+        <p>本应用请求读取您的 Apple HealthKit 经期数据，仅用于以下目的：</p>
+        <ul>
+            <li>和头痛记录做时间对照</li>
+            <li>在记录统计页面展示经期记录对照图表</li>
+        </ul>
+        <div class="highlight">
+            <p>本应用仅读取经期数据，不会向 HealthKit 写入任何数据。经期数据仅在您的设备本地处理，不会上传至任何服务器。</p>
+        </div>
+
+        <h3>2.4 复诊报告示例与个人导出</h3>
+        <p>示例只使用应用内的虚构数据，无需健康、定位或相册权限。示例内容不会写入个人记录，也不会参与同步、导出或分享。</p>
+        <p>个人导出会在设备上生成临时文件，可能包含个人档案、发作记录和健康事件。请在系统分享面板中核对接收方。第三方收到的副本由接收方管理，删除应用内记录不会删除已分享的副本。</p>
+
+        <p>导出的 CSV 可能包含天气与地名。切换语言不会将个人文字传给翻译服务。用药提醒使用本地通知，锁屏可能显示药物信息，可在系统设置调整通知预览。</p>
+        <h2>3. 第三方服务</h2>
+        <p>本应用使用以下 Apple 官方服务：</p>
+        <ul>
+            <li><strong>Apple WeatherKit</strong> — 获取天气数据（需位置权限）</li>
+            <li><strong>Apple CloudKit</strong> — iCloud 数据同步（可选）</li>
+            <li><strong>Apple HealthKit</strong> — 读取经期数据（需用户授权）</li>
+            <li><strong>Apple StoreKit</strong> — 处理应用内购买</li>
+        </ul>
+        <p>本应用不包含任何第三方广告 SDK、分析 SDK、追踪 SDK 或崩溃报告 SDK。</p>
+
+        <h2>4. 广告与追踪</h2>
+        <div class="highlight">
+            <p><strong>本应用不含任何广告，不追踪用户行为，不收集任何分析数据。</strong></p>
+        </div>
+
+        <h2>5. 应用内购买</h2>
+        <p>本应用提供高级版订阅和一次性买断选项。所有购买均通过 Apple 的 App Store 支付系统处理，开发者不会收集或存储您的任何支付信息。</p>
+
+        <h2>6. 数据安全</h2>
+        <ul>
+            <li>本地数据受设备自身的安全保护（Face ID、Touch ID、设备密码）</li>
+            <li>iCloud 同步数据保存在您的 CloudKit 私有数据库中</li>
+            <li>开发者无法直接访问您的 iCloud 私有数据库内容</li>
+        </ul>
+
+        <h2>7. 数据删除</h2>
+        <p>您可以随时在应用内删除任何记录或重置所有数据。删除可能同步到其他设备，已分享的副本不会一并删除。</p>
+
+        <h2>8. 儿童隐私</h2>
+        <p>本应用不针对 13 岁以下儿童，不会故意收集未成年人的个人信息。</p>
+
+        <h2>9. 隐私政策更新</h2>
+        <p>我们可能会不时更新本隐私政策。更新后的版本将在此页面发布，并更新"最后更新"日期。</p>
+
+        <h2>10. 联系我们</h2>
+        <p>如果您对本隐私政策有任何疑问或建议，请通过以下方式联系我们：</p>
+        <ul>
+            <li>邮箱：<a href="mailto:ailehuoquan@163.com">ailehuoquan@163.com</a></li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p>© 2026 徐晓龙. All rights reserved.</p>
+    </div>
+</body>
+</html>
